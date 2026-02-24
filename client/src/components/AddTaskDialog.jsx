@@ -7,7 +7,7 @@ const AddTaskDialog = ({ onClose, onSubmit }) => {
     title: '',
     description: '',
   });
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [isSubmitting, setIsSubmitting] = useState(true);
   const [error, setError] = useState(null);
 
   const handleChange = (e) => {
